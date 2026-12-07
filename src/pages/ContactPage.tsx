@@ -212,7 +212,7 @@ export const ContactPage: React.FC = () => {
                     Inquiry Received with Distinction
                   </h4>
                   <p className="text-xs leading-relaxed">
-                    Thank you, {formData.fullName || 'Valued Client'}. Your inquiry regarding "{formData.subject || formData.enquiryType}" has been logged with ticket reference #RK-{Math.floor(100000 + Math.random() * 900000)}. Our advisory team will respond shortly.
+                    Thank you, {formData.fullName || 'Valued Client'}. Your inquiry regarding "{formData.subject || formData.enquiryType}" has been logged with ticket reference #{ticketNumber}. Our advisory team will respond shortly.
                   </p>
                 </div>
               </div>
